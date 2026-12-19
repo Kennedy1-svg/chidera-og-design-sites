@@ -6,7 +6,7 @@
 <title>Chidera OG Onyekachukwu &mdash; Digital Home</title>
 <meta name="description" content="Chidera OG Onyekachukwu, a multidisciplinary creator &amp; builder somewhere between artistry, technology, and creative entrepreneurship. Come on in, the door to my digital home is open.">
 <meta name="author" content="Chidera OG Onyekachukwu">
-<meta name="theme-color" content="#F72585">
+<meta name="theme-color" content="#6F1D1B">
 <link rel="canonical" href="https://chidera-og-sites.netlify.app/design-8/">
 
 <!-- tab icon: COG monogram -->
@@ -45,17 +45,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --plaster:#FBFAFF;
-    --plaster-2:#FFFFFF;
-    --charcoal:#15132B;
-    --door:#F72585;
-    --teal:#2F5BFF;
-    --sun:#FFD23F;
-    --lime:#B6F24A;
-    --violet:#8B5CF6;
-    --line:#E4E2F2;
-    --muted:#6E6A8E;
-    --ink:#3B3858;
+    --plaster:#FFF8E7;
+    --plaster-2:#FFFDF6;
+    --charcoal:#432818;
+    --door:#6F1D1B;
+    --teal:#99582A;
+    --sun:#FFE6A7;
+    --lime:#BB9457;
+    --violet:#432818;
+    --line:#EBD9B4;
+    --muted:#8A6A50;
+    --ink:#5C3D28;
     --ease:cubic-bezier(.77,0,.18,1);
     --spring:cubic-bezier(.34,1.56,.64,1);
   }
@@ -119,7 +119,7 @@
     font-family:'Fira Code';font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--plaster);
     transition:width .35s var(--spring),height .35s var(--spring),margin .35s var(--spring),background .3s,border-color .3s;
   }
-  .cursor-ring.hover{width:70px;height:70px;margin:-35px 0 0 -35px;background:rgba(247,37,133,.12);border-color:var(--door);}
+  .cursor-ring.hover{width:70px;height:70px;margin:-35px 0 0 -35px;background:rgba(111,29,27,.12);border-color:var(--door);}
   .cursor-ring.label{width:90px;height:90px;margin:-45px 0 0 -45px;background:var(--door);border-color:var(--door);}
   @media (hover:none){.cursor,.cursor-ring{display:none;}}
   @media (hover:hover) and (prefers-reduced-motion:no-preference){body,a,button{cursor:none;}}
@@ -157,7 +157,7 @@
 
   /* ---------- NAV ---------- */
   nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:transform .5s var(--ease),background .4s;}
-  nav.scrolled{background:rgba(251,250,255,0.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  nav.scrolled{background:rgba(255,248,231,0.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
   nav.hide{transform:translateY(-100%);}
   nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 32px;}
   .logo{font-family:'Space Grotesk';font-weight:700;font-size:1.05rem;display:flex;align-items:center;gap:10px;}
@@ -194,8 +194,8 @@
   .door-stage{position:relative;width:190px;height:270px;margin:0 auto 46px;perspective:900px;}
   .door-light{
     position:absolute;inset:0;border-radius:95px 95px 6px 6px;overflow:hidden;
-    background:radial-gradient(circle at 50% 60%, #FFF7B0 0%, var(--sun) 40%, var(--door) 100%);
-    box-shadow:0 0 0 rgba(255,210,63,0);transition:box-shadow .9s;
+    background:radial-gradient(circle at 50% 60%, #FFF1CF 0%, var(--sun) 40%, var(--door) 100%);
+    box-shadow:0 0 0 rgba(255,230,167,0);transition:box-shadow .9s;
   }
   .door-light::before{
     content:'OG';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
@@ -206,17 +206,17 @@
   .door-panel{
     position:absolute;inset:0;border:3px solid var(--charcoal);border-radius:95px 95px 6px 6px;
     background:
-      repeating-linear-gradient(135deg, transparent, transparent 10px, rgba(21,19,43,0.05) 10px, rgba(21,19,43,0.05) 11px),
+      repeating-linear-gradient(135deg, transparent, transparent 10px, rgba(67,40,24,0.05) 10px, rgba(67,40,24,0.05) 11px),
       var(--plaster);
     transform-origin:left center;transition:transform 1.1s var(--ease);
     transform-style:preserve-3d;
   }
-  .door-panel .knob{position:absolute;right:24px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--door);box-shadow:0 0 0 4px rgba(247,37,133,.15);}
-  .door-panel .inset{position:absolute;left:26px;right:26px;border:2px solid rgba(21,19,43,.2);border-radius:6px;}
+  .door-panel .knob{position:absolute;right:24px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--door);box-shadow:0 0 0 4px rgba(111,29,27,.15);}
+  .door-panel .inset{position:absolute;left:26px;right:26px;border:2px solid rgba(67,40,24,.2);border-radius:6px;}
   .door-panel .inset.a{top:46px;height:80px;border-radius:60px 60px 6px 6px;}
   .door-panel .inset.b{bottom:22px;height:80px;}
   .door-stage:hover .door-panel,.door-stage.open .door-panel{transform:rotateY(-78deg);}
-  .door-stage:hover .door-light,.door-stage.open .door-light{box-shadow:0 0 80px 20px rgba(255,210,63,.45);}
+  .door-stage:hover .door-light,.door-stage.open .door-light{box-shadow:0 0 80px 20px rgba(255,230,167,.45);}
   .door-hint{position:absolute;right:-120px;top:30px;font-family:'Caveat';font-size:1.4rem;color:var(--door);transform:rotate(8deg);white-space:nowrap;}
   .door-hint svg{position:absolute;left:-46px;top:16px;}
   .door-hint path{stroke-dasharray:80;stroke-dashoffset:80;animation:draw 1s 3.2s var(--ease) forwards;}
@@ -270,9 +270,9 @@
   .window{aspect-ratio:4/5;position:relative;perspective:1000px;}
   .window-scene{
     position:absolute;inset:0;border:3px solid var(--charcoal);overflow:hidden;
-    background:linear-gradient(180deg,#7DD3FC 0%,#C4B5FD 55%,#FF8FC7 100%);
+    background:linear-gradient(180deg,#FFE6A7 0%,#BB9457 55%,#99582A 100%);
   }
-  .window-scene .sun{position:absolute;width:90px;height:90px;border-radius:50%;background:#FFF59D;left:50%;top:30%;margin-left:-45px;box-shadow:0 0 60px #FFE66D;animation:sunrise 6s ease-in-out infinite alternate;}
+  .window-scene .sun{position:absolute;width:90px;height:90px;border-radius:50%;background:#FFF1CF;left:50%;top:30%;margin-left:-45px;box-shadow:0 0 60px #FFE6A7;animation:sunrise 6s ease-in-out infinite alternate;}
   @keyframes sunrise{from{transform:translateY(30px)}to{transform:translateY(-20px)}}
   .window-scene .hill{position:absolute;bottom:-40px;left:-20%;width:140%;height:45%;background:var(--lime);border-radius:50% 50% 0 0;}
   .window-scene .hill.h2{background:var(--teal);left:10%;bottom:-60px;height:40%;}
@@ -283,7 +283,7 @@
   .window-scene .caption{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-family:'Fira Code';font-size:.68rem;color:var(--plaster);z-index:2;padding:0 20px;}
   .shutter{
     position:absolute;top:0;bottom:0;width:50%;border:3px solid var(--charcoal);
-    background:repeating-linear-gradient(0deg,var(--plaster) 0 14px,#E8E4FF 14px 16px);
+    background:repeating-linear-gradient(0deg,var(--plaster) 0 14px,#F2E1C0 14px 16px);
     transition:transform 1.4s .5s var(--ease);z-index:3;
   }
   .shutter.l{left:0;transform-origin:left;}
@@ -359,10 +359,10 @@
   .proj-card p{color:var(--ink);font-size:0.95rem;max-width:90%;}
   .proj-arrow{position:absolute !important;left:38px;top:36px;width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;display:flex;align-items:center;justify-content:center;transition:transform .5s var(--spring) !important;}
   .proj-card:hover .proj-arrow{transform:rotate(-45deg) scale(1.1);}
-  .proj-card{background:var(--t,#FFE4F1);}
-  .proj-card:nth-child(2){--c:var(--teal);--t:#E3EAFF;}
-  .proj-card:nth-child(3){--c:var(--charcoal);--t:#FFF5CC;}
-  .proj-card:nth-child(4){--c:var(--violet);--t:#EEE6FF;}
+  .proj-card{background:var(--t,#F3DCD5);}
+  .proj-card:nth-child(2){--c:var(--teal);--t:#F2E1CF;}
+  .proj-card:nth-child(3){--c:var(--charcoal);--t:#FFF0C9;}
+  .proj-card:nth-child(4){--c:var(--violet);--t:#EBDCCB;}
 
   /* ---------- RESUME ---------- */
   .resume-card{
@@ -397,9 +397,9 @@
   .channel-glyph .lf{position:absolute;inset:0;border:2px solid var(--charcoal);border-radius:30px 30px 3px 3px;background:#fff;transform-origin:left;transition:transform .8s var(--ease);}
   .channel-glyph .lf::after{content:'';position:absolute;right:8px;top:50%;width:7px;height:7px;border-radius:50%;background:var(--teal);}
   .channel-card:hover .lf{transform:rotateY(-75deg);}
-  .channel-card{background:var(--ct,#FFF8D6);}
-  .channel-card:nth-child(2){--g:var(--teal);--ct:#E3EAFF;}
-  .channel-card:nth-child(3){--g:var(--door);--ct:#FFE4F1;}
+  .channel-card{background:var(--ct,#FFF3D6);}
+  .channel-card:nth-child(2){--g:var(--teal);--ct:#F2E1CF;}
+  .channel-card:nth-child(3){--g:var(--door);--ct:#F3DCD5;}
   .channel-card h3{font-size:1.3rem;margin-bottom:8px;}
   .channel-card p{color:var(--ink);font-size:0.9rem;}
 
@@ -431,7 +431,7 @@
   .screen::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--door),var(--sun),var(--teal),var(--door));background-size:300% 100%;animation:tv 4s linear infinite;opacity:.85;}
   .screen::before{content:'\25B6';position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:center;color:var(--plaster);font-size:1rem;}
   @keyframes tv{to{background-position:300% 0}}
-  .vinyl{width:66px;height:66px;border-radius:50%;background:repeating-radial-gradient(circle,#15132B 0 2px,#2A2750 2px 4px);position:relative;animation:spin 3s linear infinite;animation-play-state:paused;}
+  .vinyl{width:66px;height:66px;border-radius:50%;background:repeating-radial-gradient(circle,#432818 0 2px,#5A3A26 2px 4px);position:relative;animation:spin 3s linear infinite;animation-play-state:paused;}
   .vinyl::after{content:'';position:absolute;inset:23px;border-radius:50%;background:var(--door);}
   .shelf-col:hover .vinyl,.vinyl.playing{animation-play-state:running;}
   .eq{display:flex;gap:3px;align-items:flex-end;height:30px;margin-left:12px;}
@@ -448,7 +448,7 @@
 
   /* ---------- PHILOSOPHY ---------- */
   #philosophy{text-align:center;background:var(--charcoal);color:var(--plaster);padding:160px 0;}
-  #philosophy .room-label{color:#A5A1D0;}
+  #philosophy .room-label{color:#D9C29A;}
   .quote{font-family:'Space Grotesk';font-weight:600;font-size:clamp(2rem,5.4vw,4.2rem);line-height:1.1;max-width:960px;margin:0 auto;letter-spacing:-.03em;}
   .quote .w{opacity:.12;transition:opacity .3s, color .3s;display:inline-block;}
   .quote .w.lit{opacity:1;}
@@ -502,20 +502,7 @@
     .preloader{display:none;}
   }
 
-  /* ---------- MOVING FOOTNOTES (quiet) ---------- */
   .room{border-bottom:none;}
-  .footnote{position:relative;overflow:hidden;background:var(--plaster-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;}
-  .footnote::before,.footnote::after{content:'';position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none;}
-  .footnote::before{left:0;background:linear-gradient(90deg,var(--plaster-2),transparent);}
-  .footnote::after{right:0;background:linear-gradient(-90deg,var(--plaster-2),transparent);}
-  .fn-track{display:flex;width:max-content;animation:marquee 40s linear infinite;}
-  .footnote:hover .fn-track{animation-play-state:paused;}
-  .fn-track span{font-family:'Fira Code';font-size:.76rem;color:var(--muted);white-space:nowrap;padding-right:34px;display:inline-flex;align-items:center;gap:34px;letter-spacing:.02em;}
-  .fn-track span::after{content:'\2726';color:var(--door);font-size:.62rem;opacity:.7;}
-  .footnote.dark{background:var(--charcoal);border-color:#2A2750;}
-  .footnote.dark::before{background:linear-gradient(90deg,var(--charcoal),transparent);}
-  .footnote.dark::after{background:linear-gradient(-90deg,var(--charcoal),transparent);}
-  .footnote.dark span{color:#A5A1D0;}
 
   /* ---------- NEW CONTENT BITS ---------- */
   .about-copy .lead{font-size:1.15rem;color:var(--charcoal);font-weight:500;}
@@ -560,10 +547,6 @@
     .about-copy .scribble.big{white-space:normal;}
   }
   @media (prefers-reduced-motion:reduce){
-    .fn-track{width:auto;justify-content:center;}
-    .fn-track span{white-space:normal;text-align:center;padding:0 24px;}
-    .fn-track span::after{display:none;}
-    .fn-track span[aria-hidden]{display:none;}
     .hl{background-size:100% 2px;}
   }
 
@@ -596,11 +579,11 @@
   .writing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
   .write-card{
     display:flex;flex-direction:column;gap:14px;min-height:170px;padding:30px 28px;border-radius:18px;
-    background:var(--wt,#FFE4F1);border:1.5px solid transparent;
+    background:var(--wt,#F3DCD5);border:1.5px solid transparent;
     transition:transform .5s var(--spring),border-color .3s,box-shadow .4s,opacity 1s var(--ease),translate 1s var(--ease);
   }
-  .write-card:nth-child(2){--wt:#E3EAFF;}
-  .write-card:nth-child(3){--wt:#FFF5CC;}
+  .write-card:nth-child(2){--wt:#F2E1CF;}
+  .write-card:nth-child(3){--wt:#FFF0C9;}
   .write-card:hover{transform:translateY(-8px);border-color:var(--charcoal);box-shadow:8px 8px 0 var(--charcoal);}
   .w-cat{align-self:flex-start;font-family:'Fira Code';font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--door);background:#fff;padding:5px 12px;border-radius:40px;}
   .write-card h3{font-size:1.55rem;line-height:1.2;letter-spacing:-.01em;}
@@ -691,6 +674,99 @@
   @keyframes ic-drive{from{transform:translateX(-3px)}to{transform:translateX(3px)}}
   @keyframes ic-ring{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
   @keyframes ic-flash{0%,100%{transform:scale(1.1)}50%{transform:scale(1.25)}}
+
+  /* ---------- FOOTNOTE TICKERS (inside each section) ---------- */
+  .footnote{
+    display:flex;align-items:stretch;max-width:780px;margin:90px auto 0;text-align:left;
+    background:#fff;border:2px solid var(--charcoal);border-radius:60px;box-shadow:6px 6px 0 var(--door);overflow:hidden;
+  }
+  .fn-pin{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;padding:0 18px 0 20px;background:var(--door);color:#fff;
+    font-family:'Fira Code';font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;}
+  .fn-pin svg{width:18px;height:18px;animation:pin-bob 1.6s ease-in-out infinite;}
+  @keyframes pin-bob{50%{transform:translateY(-3px)}}
+  .fn-window{flex:1;overflow:hidden;padding:15px 0;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);}
+  .fn-text{display:inline-block;white-space:nowrap;padding-left:100%;font-family:'Space Grotesk';font-weight:500;font-size:1.02rem;color:var(--charcoal);
+    animation:fn-ticker var(--dur,16s) linear infinite;}
+  .footnote:hover .fn-text,.footnote:not(.in) .fn-text{animation-play-state:paused;}
+  @keyframes fn-ticker{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+  .footnote.dark{border-color:#fff;box-shadow:6px 6px 0 var(--sun);}
+  .footnote.dark .fn-pin{background:var(--sun);color:var(--charcoal);}
+  #experience .footnote{box-shadow:6px 6px 0 var(--teal);} #experience .fn-pin{background:var(--teal);}
+  #stash .footnote{box-shadow:6px 6px 0 var(--violet);} #stash .fn-pin{background:var(--violet);}
+  #shelf .footnote{box-shadow:6px 6px 0 var(--teal);} #shelf .fn-pin{background:var(--teal);}
+
+  /* ---------- SMALLER HEADSHOT ---------- */
+  .about-grid{grid-template-columns:320px 1fr;gap:80px;}
+  .sec-sub{font-family:'Fira Code';font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--door);}
+
+  /* ---------- STORE CARDS ---------- */
+  .stash-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding-top:16px;}
+  .stash-card{
+    position:relative;display:flex;flex-direction:column;gap:6px;padding:30px 22px 22px;border-radius:22px;
+    background:var(--sc);color:var(--charcoal);border:2px solid var(--charcoal);box-shadow:8px 8px 0 var(--charcoal);
+    transform:rotate(var(--tilt));
+    transition:transform .5s var(--spring),box-shadow .4s,opacity 1s var(--ease),translate 1s var(--ease);
+  }
+  .stash-card:hover{transform:rotate(0deg) translateY(-8px);box-shadow:12px 14px 0 var(--charcoal);}
+  .stash-card.on-dark{color:#fff;}
+  .stash-sticker{position:absolute;top:-16px;right:14px;display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--charcoal);
+    border:2px solid var(--charcoal);border-radius:40px;padding:3px 12px;font-family:'Caveat';font-size:1.2rem;font-weight:700;
+    transform:rotate(5deg);box-shadow:2px 2px 0 var(--charcoal);transition:transform .5s var(--spring);}
+  .stash-card:hover .stash-sticker{transform:rotate(-4deg) scale(1.08);}
+  .stash-sticker .live{width:9px;height:9px;border-radius:50%;background:#6F1D1B;animation:pulse 1.2s ease-in-out infinite;box-shadow:0 0 0 3px rgba(111,29,27,.2);}
+  .stash-art{width:62px;height:62px;border-radius:18px;background:#fff;color:var(--charcoal);border:2px solid var(--charcoal);
+    display:flex;align-items:center;justify-content:center;margin-bottom:10px;transition:transform .5s var(--spring);}
+  .stash-art svg{width:30px;height:30px;}
+  .stash-card:hover .stash-art{transform:rotate(-10deg) scale(1.08);}
+  .stash-card .stash-label{font-family:'Fira Code';font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:inherit;opacity:.75;margin:0;}
+  .stash-card h3{font-size:1.5rem;line-height:1.15;letter-spacing:-.01em;}
+  .stash-card p{font-size:.92rem;opacity:.85;}
+  .stash-actions{margin-top:auto;padding-top:18px;display:flex;flex-direction:column;gap:10px;}
+  .s-btn{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;
+    background:var(--charcoal);color:#fff;border:2px solid var(--charcoal);font-family:'Space Grotesk';font-weight:600;font-size:.92rem;
+    box-shadow:3px 3px 0 rgba(67,40,24,.35);transition:transform .25s var(--spring),box-shadow .25s,background .25s,color .25s;
+  }
+  .s-btn b{font-weight:400;display:inline-block;transition:transform .35s var(--spring);}
+  .s-btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--charcoal);background:#fff;color:var(--charcoal);}
+  .s-btn:hover b{transform:translate(3px,-3px);}
+  .s-btn:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--charcoal);}
+  .s-btn.ghost{background:transparent;color:var(--charcoal);}
+  .s-btn.ghost:hover{background:#fff;}
+  .on-dark .s-btn{background:#fff;color:var(--charcoal);border-color:#fff;}
+  .on-dark .s-btn:hover{background:var(--charcoal);color:#fff;border-color:var(--charcoal);}
+
+  /* ---------- BOOKING POP-UP ---------- */
+  .book-modal{position:fixed;inset:0;z-index:180;background:rgba(67,40,24,.55);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:20px;}
+  .book-modal[hidden]{display:none;}
+  .book-sheet{position:relative;width:min(880px,100%);height:min(760px,92vh);background:#fff;border:2px solid var(--charcoal);border-radius:24px;
+    box-shadow:10px 10px 0 var(--door);padding:28px 28px 20px;display:flex;flex-direction:column;animation:sheet-in .45s var(--spring);}
+  @keyframes sheet-in{from{transform:translateY(30px) scale(.97);opacity:0}}
+  .book-sheet h3{font-size:1.5rem;margin-bottom:4px;}
+  .book-sheet p{color:var(--muted);font-size:.92rem;margin-bottom:14px;}
+  .book-sheet iframe{flex:1;width:100%;border:1px solid var(--line);border-radius:14px;}
+  .book-close{position:absolute;top:14px;right:16px;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--charcoal);background:#fff;font-size:1.4rem;line-height:1;}
+  .book-close:hover{background:var(--charcoal);color:#fff;}
+
+  @media (max-width:1000px){ .stash-grid{grid-template-columns:1fr 1fr;row-gap:40px;} }
+  @media (max-width:820px){
+    .about-grid{grid-template-columns:1fr;}
+    .window{max-width:300px;margin:0 auto;width:100%;}
+    .footnote{margin-top:64px;}
+    .fn-lbl{display:none;}
+    .fn-pin{padding:0 14px;}
+  }
+  @media (max-width:600px){ .stash-grid{grid-template-columns:1fr;} }
+  @media (prefers-reduced-motion:reduce){
+    .fn-text{padding-left:0;white-space:normal;padding-right:20px;}
+    .stash-card{transform:none;}
+  }
+
+  /* ---------- PALETTE TOUCHES ---------- */
+  .hl-3{color:var(--charcoal);}
+  .career-card[style*="--violet"] .c-logo,.career-card[style*="--door"] .c-logo,.career-card[style*="--teal"] .c-logo{color:#FFE6A7;}
+  .stash-card.on-dark .stash-art{color:var(--charcoal);}
 </style>
 </head>
 <body class="loading">
@@ -734,10 +810,10 @@
   <div class="blob b3" data-depth="0.3"></div>
   <div class="blob b4" data-depth="-0.4"></div>
 
-  <div class="shape s1" data-depth="1.2"><svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" fill="none" stroke="#F72585" stroke-width="3"/></svg></div>
-  <div class="shape s2" data-depth="-1"><svg width="60" height="24" viewBox="0 0 60 24"><path d="M2 12 Q 9 2 16 12 T 30 12 T 44 12 T 58 12" fill="none" stroke="#2F5BFF" stroke-width="3" stroke-linecap="round"/></svg></div>
-  <div class="shape s3" data-depth="-1.4"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#FFD23F"/></svg></div>
-  <div class="shape s4" data-depth="0.9"><svg width="44" height="44" viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="32" fill="none" stroke="#15132B" stroke-width="3" transform="rotate(15 22 22)"/></svg></div>
+  <div class="shape s1" data-depth="1.2"><svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="20" fill="none" stroke="#6F1D1B" stroke-width="3"/></svg></div>
+  <div class="shape s2" data-depth="-1"><svg width="60" height="24" viewBox="0 0 60 24"><path d="M2 12 Q 9 2 16 12 T 30 12 T 44 12 T 58 12" fill="none" stroke="#99582A" stroke-width="3" stroke-linecap="round"/></svg></div>
+  <div class="shape s3" data-depth="-1.4"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#BB9457"/></svg></div>
+  <div class="shape s4" data-depth="0.9"><svg width="44" height="44" viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="32" fill="none" stroke="#432818" stroke-width="3" transform="rotate(15 22 22)"/></svg></div>
 
   <div class="wrap">
     <div class="badge" aria-hidden="true">
@@ -750,7 +826,7 @@
       <div class="door-light"></div>
       <div class="door-panel"><span class="inset a"></span><span class="inset b"></span><span class="knob"></span></div>
       <div class="door-hint">
-        <svg width="44" height="30" viewBox="0 0 44 30"><path d="M42 4 Q 20 2 6 24 M6 24 L4 14 M6 24 L15 22" fill="none" stroke="#F72585" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg width="44" height="30" viewBox="0 0 44 30"><path d="M42 4 Q 20 2 6 24 M6 24 L4 14 M6 24 L15 22" fill="none" stroke="#6F1D1B" stroke-width="2" stroke-linecap="round"/></svg>
         go on, open it
       </div>
     </div>
@@ -760,15 +836,15 @@
     <p class="hero-title reveal"><i>&#10022;</i> Olugbajie Mmadu 1 <i>&#10022;</i></p>
     <p class="hero-tag reveal">Somewhere between <span class="hl hl-1">artistry</span>, <span class="hl hl-2">technology</span>, and <span class="hl hl-3">creative entrepreneurship</span>.</p>
     <div class="hero-social reveal">
-      <a href="https://www.linkedin.com/in/chidera-og-onyekachukwu-705103183" target="_blank" rel="noopener">LinkedIn <b>&rarr;</b></a><a href="https://www.instagram.com/mamichidera" target="_blank" rel="noopener">Instagram <b>&rarr;</b></a><a href="https://www.tiktok.com/@mamichidera" target="_blank" rel="noopener">TikTok <b>&rarr;</b></a>
+      <a href="https://www.linkedin.com/in/chidera-og-onyekachukwu-705103183" target="_blank" rel="noopener">LinkedIn <b>&rarr;</b></a><a href="https://www.instagram.com/mamichidera" target="_blank" rel="noopener">Instagram <b>&rarr;</b></a><a href="https://www.tiktok.com/@mamichidera" target="_blank" rel="noopener">TikTok</a>
     </div>
     <p class="hero-copy reveal">Consider this like my digital residence. Just like I have a physical home, this is where I reside online. Here, you will find my work experience over the years, projects that I&rsquo;m working on, creative channels, and my media library.</p>
     <p class="hero-copy reveal"><span class="scribble" style="font-size:1.6rem;">Oh, you are in for a treat.</span></p>
     <a href="#about" class="scrolldown"><span class="line"></span>open the door</a>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">You are presently at the door to my digital home; scroll down to enter the living room.</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>You are presently at the door to my digital home; scroll down to enter the living room.</span></div></div>
 
 <!-- 2. ABOUT — LIVING ROOM -->
 <section id="about" class="room">
@@ -788,75 +864,112 @@
         <p class="reveal muted-note">Make yourself at home. Everything here, like me, is a work in progress.</p>
       </div>
     </div>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">You are in the living room now.</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>You are in the living room now.</span></div></div>
 
 <!-- 3. EXPERIENCE — KITCHEN -->
 <section id="experience" class="room">
   <span class="room-label" data-type>Room 02 &mdash; The Kitchen</span>
   <div class="wrap">
-    <div class="sec-head stack"><h2 class="split" data-split>The Kitchen</h2><span class="sec-line"></span><p class="sec-sub">Experience over the years</p></div>
+    <div class="sec-head stack"><h2 class="split" data-split>Experience over the years</h2><span class="sec-line"></span><p class="sec-sub">The Kitchen</p></div>
     <div class="career-wrap reveal">
       <div class="career-ctrl">
         <span class="swipe-hint scribble">&larr; swipe &rarr;</span>
         <div><button class="c-btn" id="careerPrev" aria-label="Previous roles">&larr;</button><button class="c-btn" id="careerNext" aria-label="Next roles">&rarr;</button></div>
       </div>
       <div class="career-track" id="careerTrack" data-cursor="drag">
-        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.5"/><circle cx="18" cy="10" r=".6" fill="currentColor"/></svg></span><h3>Photography &amp; Videography</h3><p>Social Media Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--teal)"><span class="cc-pin"></span><span class="c-logo ic-pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><h3>Design Sector</h3><p>Content Associate</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.5"/><circle cx="18" cy="10" r=".6" fill="currentColor"/></svg></span><h3>Photography &amp; Videography Studios</h3><p>Social Media Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--teal)"><span class="cc-pin"></span><span class="c-logo ic-pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><h3>Design Agency</h3><p>Content Associate</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
         <div class="career-card" style="--lc:var(--violet)"><span class="cc-pin"></span><span class="c-logo ic-music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Music Artiste</h3><p>Project Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--sun)"><span class="cc-pin"></span><span class="c-logo ic-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 10v6"/></svg></span><h3>Higher Institution</h3><p>Lecturer</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--lime)"><span class="cc-pin"></span><span class="c-logo ic-bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M4 16a8 8 0 0 1 16 0z"/><path d="M12 8V5"/><path d="M10 5h4"/></svg></span><h3>Hospitality Sector</h3><p>Project Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-truck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h12v11H2z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><h3>Logistics Sector</h3><p>Media Support</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--teal)"><span class="cc-pin"></span><span class="c-logo ic-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2.5"/><path d="M2 10.5h20"/><path d="M6 15h4"/><path d="M15 15h3"/></svg></span><h3>Fintech Sector</h3><p>Customer Care Rep</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--violet)"><span class="cc-pin"></span><span class="c-logo ic-media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2.5"/><path d="M16 2l-4 4-4-4"/><path d="M10 11v5.5l4.5-2.75z" fill="currentColor"/></svg></span><h3>Media Sector</h3><p>Growth Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
-        <div class="career-card" style="--lc:var(--sun)"><span class="cc-pin"></span><span class="c-logo ic-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5S5.5 9.6 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9.6 12 2.5 12 2.5z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span><h3>Oil &amp; Gas Sector</h3><p>Sales Coordinator</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--lime)"><span class="cc-pin"></span><span class="c-logo ic-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 10v6"/></svg></span><h3>Higher Institution</h3><p>Lecturer</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M4 16a8 8 0 0 1 16 0z"/><path d="M12 8V5"/><path d="M10 5h4"/></svg></span><h3>Hospitality Sector</h3><p>Project Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--teal)"><span class="cc-pin"></span><span class="c-logo ic-truck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h12v11H2z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><h3>Logistics Sector</h3><p>Media Support</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--violet)"><span class="cc-pin"></span><span class="c-logo ic-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2.5"/><path d="M2 10.5h20"/><path d="M6 15h4"/><path d="M15 15h3"/></svg></span><h3>Fintech Sector</h3><p>Customer Care Rep</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--lime)"><span class="cc-pin"></span><span class="c-logo ic-media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2.5"/><path d="M16 2l-4 4-4-4"/><path d="M10 11v5.5l4.5-2.75z" fill="currentColor"/></svg></span><h3>Media Sector</h3><p>Growth Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5S5.5 9.6 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9.6 12 2.5 12 2.5z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span><h3>Oil &amp; Gas Sector</h3><p>Sales Coordinator</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
       </div>
       <div class="career-progress"><span id="careerBar"></span></div>
     </div>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">Do you like my kitchen area? You can tell I&rsquo;ve been cooking, no?</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>Do you like my kitchen area? You can tell I&rsquo;ve been cooking, no?</span></div></div>
 
 <!-- 4. CURRENT PROJECTS — BEDROOM -->
 <section id="projects" class="room">
   <span class="room-label" data-type>Room 03 &mdash; The Bedroom</span>
   <div class="wrap">
-    <div class="sec-head stack"><h2 class="split" data-split>The Bedroom</h2><span class="sec-line"></span><p class="sec-sub">Current projects</p></div>
+    <div class="sec-head stack"><h2 class="split" data-split>Current Projects</h2><span class="sec-line"></span><p class="sec-sub">The Bedroom</p></div>
     <div class="writing-grid">
       <a href="#" class="write-card reveal"><span class="w-cat">Creative Director &amp; Founder</span><h3>Kefiyi Studios</h3></a>
       <a href="#" class="write-card reveal"><span class="w-cat">Creative Director &amp; Founder</span><h3>The Highflyers Company</h3></a>
       <a href="#" class="write-card reveal"><span class="w-cat">Co-Founder</span><h3>Algoraware Technology Solutions</h3></a>
     </div>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">We are halfway through this digital tour now. You are in the bedroom now. Just like Nyesom Wike would say, &lsquo;Melembe Melembe&rsquo;, that is to say, calm down!</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>We are halfway through this digital tour now. You are in the bedroom now. Just like Nyesom Wike would say, &lsquo;Melembe Melembe&rsquo;, that is to say, calm down!</span></div></div>
 
 <!-- 5. CREATIVE STASH — STORE -->
 <section id="stash" class="room">
   <span class="room-label" data-type>Room 04 &mdash; The Store</span>
   <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Store</h2><span class="tag">/ creative stash &mdash; hover to peek inside</span></div>
-    <div class="channel-grid four">
-      <div class="channel-card reveal"><div class="channel-glyph"><span class="in">&#9733;</span><span class="lf"></span></div><span class="stash-label">Magazine &amp; Podcast</span><h3>Superstar</h3><p>Superstar Magazine &amp; Podcast.</p><div class="stash-links"><a href="https://open.spotify.com/episode/46afyIFuL7scfnwU8sO9Lw" target="_blank" rel="noopener" data-cursor="listen">Listen <b>&#8599;</b></a><a href="https://metrotimes.ng/superstar-africa-angel-nduka-nwosu-the-angel-of-consistent-doings/" target="_blank" rel="noopener" data-cursor="read">Read <b>&#8599;</b></a></div></div>
-      <a href="files/chidera-og-creative-portfolio.pdf" target="_blank" rel="noopener" class="channel-card reveal" data-cursor="open"><div class="channel-glyph"><span class="in">&#9998;</span><span class="lf"></span></div><span class="stash-label">Portfolio</span><h3>My Portfolio</h3><p>My full creative portfolio.</p><span class="stash-go">View PDF <b>&#8599;</b></span></a>
-      <a href="https://linktr.ee/mamichidera" target="_blank" rel="noopener" class="channel-card reveal" data-cursor="open"><div class="channel-glyph"><span class="in">&#10077;</span><span class="lf"></span></div><span class="stash-label">Publications</span><h3>Publications</h3><p>Everything I&rsquo;ve written, in one Linktree.</p><span class="stash-go">Read <b>&#8599;</b></span></a>
-      <a href="https://www.instagram.com/dropbydrop.ng" target="_blank" rel="noopener" class="channel-card reveal" data-cursor="open"><div class="channel-glyph"><span class="in">&#128167;</span><span class="lf"></span></div><span class="stash-label">Project Manager</span><h3>Drop by Drop</h3><p>Project manager from start to inception.</p><span class="stash-go">Visit <b>&#8599;</b></span></a>
+    <div class="sec-head stack"><h2 class="split" data-split>Creative Stash</h2><span class="sec-line"></span><p class="sec-sub">The Store</p></div>
+    <div class="stash-grid">
+      <article class="stash-card reveal" style="--sc:var(--sun);--tilt:-2deg">
+        <span class="stash-sticker"><i class="live"></i>on air</span>
+        <span class="stash-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/><path d="M8 22h8"/></svg></span>
+        <span class="stash-label">Magazine &amp; Podcast</span>
+        <h3>Superstar</h3>
+        <p>Superstar Magazine &amp; Podcast.</p>
+        <div class="stash-actions">
+          <a class="s-btn" href="https://open.spotify.com/episode/46afyIFuL7scfnwU8sO9Lw" target="_blank" rel="noopener">Hear the podcast <b aria-hidden="true">&#9654;</b></a>
+          <a class="s-btn ghost" href="https://metrotimes.ng/superstar-africa-angel-nduka-nwosu-the-angel-of-consistent-doings/" target="_blank" rel="noopener">Read the feature <b aria-hidden="true">&#8599;</b></a>
+        </div>
+      </article>
+      <article class="stash-card reveal on-dark" style="--sc:var(--teal);--tilt:1.5deg">
+        <span class="stash-sticker">the good stuff &#10022;</span>
+        <span class="stash-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></span>
+        <span class="stash-label">Portfolio</span>
+        <h3>My Portfolio</h3>
+        <p>My full creative portfolio.</p>
+        <div class="stash-actions">
+          <a class="s-btn" href="files/chidera-og-creative-portfolio.pdf" target="_blank" rel="noopener">Flip through it <b aria-hidden="true">&#8599;</b></a>
+        </div>
+      </article>
+      <article class="stash-card reveal on-dark" style="--sc:var(--door);--tilt:-1.5deg">
+        <span class="stash-sticker">words, words, words</span>
+        <span class="stash-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+        <span class="stash-label">Publications</span>
+        <h3>Publications</h3>
+        <p>Everything I&rsquo;ve written, in one Linktree.</p>
+        <div class="stash-actions">
+          <a class="s-btn" href="https://linktr.ee/mamichidera" target="_blank" rel="noopener">Read my writing <b aria-hidden="true">&#8599;</b></a>
+        </div>
+      </article>
+      <article class="stash-card reveal" style="--sc:var(--lime);--tilt:2deg">
+        <span class="stash-sticker">since 2023</span>
+        <span class="stash-art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5S5.5 9.6 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9.6 12 2.5 12 2.5z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span>
+        <span class="stash-label">Project Manager</span>
+        <h3>Drop by Drop</h3>
+        <p>Project manager from start to inception.</p>
+        <div class="stash-actions">
+          <a class="s-btn" href="https://www.instagram.com/dropbydrop.ng" target="_blank" rel="noopener">See the project <b aria-hidden="true">&#8599;</b></a>
+        </div>
+      </article>
     </div>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">In the store, you can find all my creative projects. Remember, it&rsquo;s no rush.</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>In the store, you can find all my creative projects. Remember, it&rsquo;s no rush.</span></div></div>
 
 <!-- 6. MEDIA LIBRARY — BOOKSHELF -->
 <section id="shelf" class="room">
   <span class="room-label" data-type>Room 05 &mdash; The Bookshelf</span>
   <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Bookshelf</h2><span class="tag">/ OG&rsquo;s media library</span></div>
+    <div class="sec-head stack"><h2 class="split" data-split>OG&rsquo;s Media Library</h2><span class="sec-line"></span><p class="sec-sub">The Bookshelf</p></div>
     <div class="shelf-grid">
       <div class="shelf-col reveal">
         <div class="shelf-icon"><span class="book"></span><span class="book"></span><span class="book"></span><span class="book"></span></div>
@@ -884,10 +997,10 @@
         </ul>
       </div>
     </div>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">You are in the bookshelf area now. Entertain yourself and feed your eyes.</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>You are in the bookshelf area now. Entertain yourself and feed your eyes.</span></div></div>
 
 <!-- 7. PHILOSOPHY — RESTROOM -->
 <section id="philosophy" class="room">
@@ -897,10 +1010,10 @@
     <div class="plaque-dots"><i></i><i></i><i></i></div>
     <p class="quote" id="quote">Great things always start in little rooms.</p>
     <div class="quote-sign scribble reveal">&mdash; OG</div>
+    <div class="footnote dark reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">You are in the restroom now, as the name suggests. Rest, take in the view and enjoy some philosophy.</span></div></div>
   </div>
 </section>
 
-<div class="footnote dark"><div class="fn-track"><span>You are in the restroom now, as the name suggests. Rest, take in the view and enjoy some philosophy.</span></div></div>
 
 <!-- 8. CONTACT — BALCONY -->
 <section id="contact" class="room">
@@ -910,14 +1023,23 @@
     <div class="tag reveal" style="margin-bottom:18px;">contact me</div>
     <h2 class="big-hello" id="bigHello">Let&rsquo;s talk<span class="wave">&#128075;</span></h2>
     <p class="contact-sub reveal">Book a free 15-minute creative consultation for your next project.</p>
-    <a href="#" class="btn reserve" data-magnet><span>Reserve your spot here</span> <span class="arr">&rarr;</span></a>
+    <a href="mailto:mamichidera@gmail.com?subject=Booking%20a%2015-minute%20creative%20consultation" class="btn reserve" id="reserveBtn" data-magnet><span>Reserve your spot here</span> <span class="arr">&rarr;</span></a>
     <p class="or-line reveal">or send an email</p>
     <a href="mailto:mamichidera@gmail.com" class="contact-email" id="email" data-magnet>mamichidera@gmail.com <span>&#8599;</span></a>
     <span class="copy-note" id="copyNote">click to copy &middot; or just say hi</span>
+    <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="fn-lbl">you are here</span></span><div class="fn-window"><span class="fn-text">You&rsquo;re in the balcony now. How was my digital tour? I would love to hear from you. Don&rsquo;t be shy, send me an email.</span></div></div>
   </div>
 </section>
 
-<div class="footnote"><div class="fn-track"><span>You&rsquo;re in the balcony now. How was my digital tour? I would love to hear from you. Don&rsquo;t be shy, send me an email.</span></div></div>
+
+<div class="book-modal" id="bookModal" hidden>
+  <div class="book-sheet" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+    <button class="book-close" id="bookClose" aria-label="Close">&times;</button>
+    <h3 id="bookTitle">Pick a time that works for you</h3>
+    <p>Free 15-minute creative consultation. You&rsquo;ll get a confirmation email once it&rsquo;s booked.</p>
+    <iframe id="bookFrame" title="Book a 15-minute creative consultation" loading="lazy"></iframe>
+  </div>
+</div>
 
 <footer>Chidera OG Onyekachukwu &copy; 2026 &mdash; Digital Home, all rooms accounted for. Built with <span class="heart">&#9829;</span></footer>
 
@@ -1004,12 +1126,28 @@
   }, { threshold: 1 });
   if (!reduce) $$('[data-type]').forEach(el => { el.dataset.full = el.textContent; el.textContent = ''; typeIO.observe(el); });
 
-  /* ---- quiet moving footnotes ---- */
-  $$('.fn-track').forEach(track => {
-    const src = track.querySelector('span');
-    for (let i = 0; i < 7; i++) { const c = src.cloneNode(true); c.setAttribute('aria-hidden','true'); track.appendChild(c); }
-    requestAnimationFrame(() => { track.style.animationDuration = Math.max(25, (track.scrollWidth / 2) / 38) + 's'; });
+  /* ---- footnote tickers: one sentence glides across, then starts again ---- */
+  const sizeTickers = () => $$('.fn-window').forEach(w => {
+    const t = w.querySelector('.fn-text');
+    t.style.setProperty('--dur', Math.max(9, t.offsetWidth / 75) + 's');
   });
+  sizeTickers(); addEventListener('resize', sizeTickers);
+  document.fonts && document.fonts.ready.then(sizeTickers);
+
+  /* ---- booking calendar ----
+     Paste the booking page link here (Google Calendar appointment schedule, Calendly or Cal.com).
+     While it is empty, "Reserve your spot" opens an email instead. */
+  const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0mXhES86CW1X7jBwTwALAlwxuQzgha9nWOJ1lwPOEcyOho0tLp5g6tTA6GNoZt6x8NhO_hfWPQ?gv=true';
+  (() => {
+    const btn = $('#reserveBtn'), modal = $('#bookModal'), frame = $('#bookFrame');
+    if (!BOOKING_URL || !btn) return;
+    const open = e => { e.preventDefault(); if (!frame.src) frame.src = BOOKING_URL; modal.hidden = false; document.body.style.overflow = 'hidden'; $('#bookClose').focus(); };
+    const close = () => { modal.hidden = true; document.body.style.overflow = ''; btn.focus(); };
+    btn.addEventListener('click', open);
+    $('#bookClose').addEventListener('click', close);
+    modal.addEventListener('click', e => { if (e.target === modal) close(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) close(); });
+  })();
 
   /* ---- horizontal career track ---- */
   (() => {
@@ -1133,7 +1271,7 @@
     burst(r.left + r.width/2, r.top + r.height/2);
   });
   function burst(x, y){
-    const colors = ['#F72585','#2F5BFF','#FFD23F','#B6F24A','#8B5CF6'];
+    const colors = ['#6F1D1B','#99582A','#BB9457','#BB9457','#432818'];
     for (let i = 0; i < 40; i++) {
       const c = document.createElement('span'); c.className = 'confetti';
       c.style.background = colors[i % colors.length];
