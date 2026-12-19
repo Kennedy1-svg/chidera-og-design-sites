@@ -4,6 +4,42 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Chidera OG Onyekachukwu &mdash; Digital Home</title>
+<meta name="description" content="Chidera OG Onyekachukwu, a multidisciplinary creator &amp; builder somewhere between artistry, technology, and creative entrepreneurship. Come on in, the door to my digital home is open.">
+<meta name="author" content="Chidera OG Onyekachukwu">
+<meta name="theme-color" content="#F72585">
+<link rel="canonical" href="https://chidera-og-sites.netlify.app/design-8/">
+
+<!-- tab icon: COG monogram -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<!-- link previews: WhatsApp, Instagram, TikTok, Facebook, LinkedIn (Open Graph) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chidera OG &mdash; Digital Home">
+<meta property="og:title" content="Chidera OG Onyekachukwu &mdash; Digital Home">
+<meta property="og:description" content="Somewhere between artistry, technology, and creative entrepreneurship. Come on in, the door is open.">
+<meta property="og:url" content="https://chidera-og-sites.netlify.app/design-8/">
+<meta property="og:image" content="https://chidera-og-sites.netlify.app/design-8/images/og-image.jpg">
+<meta property="og:image:secure_url" content="https://chidera-og-sites.netlify.app/design-8/images/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chidera OG Onyekachukwu, Digital Home: somewhere between artistry, technology, and creative entrepreneurship.">
+<meta property="og:locale" content="en_NG">
+
+<!-- link previews: X (Twitter) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chidera OG Onyekachukwu &mdash; Digital Home">
+<meta name="twitter:description" content="Somewhere between artistry, technology, and creative entrepreneurship. Come on in, the door is open.">
+<meta name="twitter:image" content="https://chidera-og-sites.netlify.app/design-8/images/og-image.jpg">
+<meta name="twitter:image:alt" content="Chidera OG Onyekachukwu, Digital Home.">
+
+<!-- search engines: who this page is about -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Chidera OG Onyekachukwu","alternateName":"Chidera OG","description":"Multidisciplinary creator & builder between artistry, technology, and creative entrepreneurship.","url":"https://chidera-og-sites.netlify.app/design-8/","image":"https://chidera-og-sites.netlify.app/design-8/images/chidera-og.jpg","email":"mailto:mamichidera@gmail.com","sameAs":["https://www.linkedin.com/in/chidera-og-onyekachukwu-705103183","https://www.instagram.com/mamichidera","https://www.tiktok.com/@mamichidera"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
@@ -196,20 +232,24 @@
   .underline-svg{position:absolute;left:-6%;bottom:-.15em;width:112%;height:.35em;overflow:visible;}
   .underline-svg path{stroke:var(--teal);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.2s 1.2s var(--ease);}
   .split.in .underline-svg path{stroke-dashoffset:0;}
-  .hero-tag{max-width:600px;margin:0 auto 30px;font-size:1.2rem;color:var(--ink);}
+  .hero-tag{max-width:720px;margin:0 auto 30px;font-size:1.2rem;color:var(--ink);}
   .rotator{display:inline-block;position:relative;color:var(--teal);font-weight:600;min-width:9ch;text-align:left;}
   .rotator span{position:absolute;left:0;top:0;opacity:0;transform:translateY(20px);transition:all .6s var(--ease);white-space:nowrap;}
   .rotator span.on{opacity:1;transform:none;position:relative;}
   .hero-copy{max-width:600px;margin:0 auto 12px;color:var(--ink);}
-  .hero-social{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px;font-family:'Fira Code';font-size:0.76rem;}
-  .hero-social a{
-    padding:9px 16px;border:1px solid var(--charcoal);border-radius:40px;position:relative;overflow:hidden;
-    transition:color .4s, transform .4s var(--spring);display:inline-block;
-  }
-  .hero-social a::before{content:'';position:absolute;inset:0;background:var(--charcoal);transform:translateY(101%);border-radius:40px;transition:transform .45s var(--ease);z-index:-1;}
-  .hero-social a:hover{color:var(--plaster);transform:translateY(-4px) rotate(-3deg);}
-  .hero-social a:hover::before{transform:none;}
-  .hero-social a:nth-child(even):hover{transform:translateY(-4px) rotate(3deg);}
+  .hero-social{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:30px auto 34px;max-width:660px;font-size:.95rem;font-weight:500;}
+  .hero-social a{position:relative;display:inline-flex;gap:6px;align-items:center;padding:2px 0;transition:color .3s;}
+  .hero-social a b{font-weight:400;color:var(--door);display:inline-block;transition:transform .4s var(--spring);}
+  .hero-social a::after{content:'';position:absolute;left:0;bottom:-2px;height:1.5px;width:100%;background:var(--door);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease);}
+  .hero-social a:hover{color:var(--door);}
+  .hero-social a:hover b{transform:translateX(5px);}
+  .hero-social a:hover::after{transform:scaleX(1);transform-origin:left;}
+  .hero-title{font-family:'Fira Code';font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:-6px 0 22px;}
+  .hero-title i{font-style:normal;color:var(--door);margin:0 10px;display:inline-block;animation:spin 6s linear infinite;}
+  .hl{font-weight:600;background:linear-gradient(currentColor,currentColor) 0 100%/0% 2px no-repeat;transition:background-size 1s var(--ease);}
+  .hl-1{color:var(--door);}.hl-2{color:var(--teal);}.hl-3{color:var(--violet);}
+  .reveal.in .hl{background-size:100% 2px;}
+  .reveal.in .hl-2{transition-delay:.4s;}.reveal.in .hl-3{transition-delay:.8s;}
   .scrolldown{margin-top:56px;font-family:'Fira Code';font-size:0.75rem;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:12px;}
   .scrolldown .line{width:1px;height:60px;background:var(--line);position:relative;overflow:hidden;}
   .scrolldown .line::after{content:'';position:absolute;left:0;top:-100%;width:100%;height:100%;background:var(--door);animation:drip 1.8s var(--ease) infinite;}
@@ -248,8 +288,11 @@
   }
   .shutter.l{left:0;transform-origin:left;}
   .shutter.r{right:0;transform-origin:right;}
-  .window.in .shutter.l{transform:rotateY(-110deg);}
-  .window.in .shutter.r{transform:rotateY(110deg);}
+  .window-scene .shutter{border:none;}
+  .window-scene .shutter.l{border-right:2px solid var(--charcoal);}
+  .window-scene .shutter.r{border-left:2px solid var(--charcoal);}
+  .window.in .shutter.l{transform:translateX(-101%);}
+  .window.in .shutter.r{transform:translateX(101%);}
   .window-cross::before,.window-cross::after{content:'';position:absolute;background:var(--charcoal);z-index:2;}
   .window-cross::before{top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;}
   .window-cross::after{left:0;right:0;top:50%;height:3px;margin-top:-1.5px;}
@@ -458,6 +501,196 @@
     .quote .w{opacity:1;}
     .preloader{display:none;}
   }
+
+  /* ---------- MOVING FOOTNOTES (quiet) ---------- */
+  .room{border-bottom:none;}
+  .footnote{position:relative;overflow:hidden;background:var(--plaster-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;}
+  .footnote::before,.footnote::after{content:'';position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none;}
+  .footnote::before{left:0;background:linear-gradient(90deg,var(--plaster-2),transparent);}
+  .footnote::after{right:0;background:linear-gradient(-90deg,var(--plaster-2),transparent);}
+  .fn-track{display:flex;width:max-content;animation:marquee 40s linear infinite;}
+  .footnote:hover .fn-track{animation-play-state:paused;}
+  .fn-track span{font-family:'Fira Code';font-size:.76rem;color:var(--muted);white-space:nowrap;padding-right:34px;display:inline-flex;align-items:center;gap:34px;letter-spacing:.02em;}
+  .fn-track span::after{content:'\2726';color:var(--door);font-size:.62rem;opacity:.7;}
+  .footnote.dark{background:var(--charcoal);border-color:#2A2750;}
+  .footnote.dark::before{background:linear-gradient(90deg,var(--charcoal),transparent);}
+  .footnote.dark::after{background:linear-gradient(-90deg,var(--charcoal),transparent);}
+  .footnote.dark span{color:#A5A1D0;}
+
+  /* ---------- NEW CONTENT BITS ---------- */
+  .about-copy .lead{font-size:1.15rem;color:var(--charcoal);font-weight:500;}
+  .about-copy .scribble.big{font-size:1.45rem;white-space:nowrap;}
+  .about-copy .goal{padding:16px 20px;border-left:3px solid var(--door);background:var(--plaster-2);border-radius:0 12px 12px 0;}
+  .about-copy .goal strong{color:var(--charcoal);}
+  .about-copy .muted-note{font-family:'Caveat';font-size:1.45rem;color:var(--teal);margin-top:8px;}
+  .about-grid{align-items:start;}
+  .window{position:sticky;top:110px;}
+
+  .hall-item{grid-template-columns:60px 1fr auto;padding:18px 24px;align-items:center;}
+  .hall-item .dot{top:50%;margin-top:-8px;}
+  .hall-year{padding-top:0;}
+  .hall-role h3{font-size:1.2rem;margin-bottom:0;}
+  .hall-role .org{margin-bottom:0;}
+  .hall-arrow{color:var(--door);font-size:1.2rem;transition:transform .4s var(--spring);}
+  .hall-item:hover .hall-arrow{transform:translateX(8px);}
+
+  .proj-grid.three{grid-template-columns:repeat(3,1fr);}
+  .proj-role{display:block;font-family:'Fira Code';font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:70px;}
+  .proj-grid.three .proj-card h3{margin:8px 0 18px;font-size:1.6rem;line-height:1.15;}
+  .proj-go{font-family:'Fira Code';font-size:.8rem;color:var(--door);}
+  .proj-card:hover .proj-role,.proj-card:hover .proj-go{color:var(--plaster);}
+
+  .channel-grid.four{grid-template-columns:repeat(4,1fr);}
+  a.channel-card{display:flex;}
+  .stash-label{display:block;font-family:'Fira Code';font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--door);margin-bottom:6px;}
+
+  .btn.reserve{font-size:.9rem;padding:20px 34px;}
+  .or-line{margin:30px 0 14px;font-family:'Fira Code';font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;}
+  .contact-email{font-size:clamp(.95rem,2vw,1.15rem);padding:14px 26px;background:transparent;color:var(--charcoal);border:1.5px solid var(--charcoal);}
+  .contact-email:hover{background:var(--charcoal);color:var(--plaster);}
+
+  @media (max-width:1000px){
+    .proj-grid.three{grid-template-columns:1fr 1fr;}
+    .channel-grid.four{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:820px){
+    .proj-grid.three,.channel-grid.four{grid-template-columns:1fr;}
+    .window{position:relative;top:0;}
+    .hall-item{grid-template-columns:44px 1fr auto;}
+    .about-copy .scribble.big{white-space:normal;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .fn-track{width:auto;justify-content:center;}
+    .fn-track span{white-space:normal;text-align:center;padding:0 24px;}
+    .fn-track span::after{display:none;}
+    .fn-track span[aria-hidden]{display:none;}
+    .hl{background-size:100% 2px;}
+  }
+
+  /* ---------- SECTION HEAD (stacked, heyarinze-style) ---------- */
+  .sec-head.stack{display:block;margin-bottom:48px;}
+  .sec-line{display:block;width:56px;height:4px;border-radius:4px;background:var(--door);margin:16px 0 14px;transform-origin:left;transform:scaleX(0);transition:transform .9s .3s var(--ease);}
+  .sec-head.stack:has(.split.in) .sec-line{transform:scaleX(1);}
+  .sec-sub{color:var(--muted);font-size:1.05rem;}
+
+  /* ---------- CAREER LIST ---------- */
+  .career{max-width:860px;}
+  .career-row{
+    display:grid;grid-template-columns:52px 120px 1fr auto 28px;gap:20px;align-items:center;
+    padding:18px 22px;border-radius:16px;border:1px solid transparent;
+    transition:background .35s,border-color .35s,transform .5s var(--ease),opacity 1s var(--ease),translate 1s var(--ease);
+  }
+  .career-row:hover{background:var(--plaster-2);border-color:var(--line);transform:translateX(6px);}
+  .c-logo{width:52px;height:52px;border-radius:14px;background:var(--lc);display:flex;align-items:center;justify-content:center;
+    font-family:'Space Grotesk';font-weight:700;font-size:1rem;color:var(--charcoal);transition:transform .5s var(--spring);}
+  .career-row:hover .c-logo{transform:rotate(-8deg) scale(1.08);}
+  .c-date{font-family:'Fira Code';font-size:.78rem;color:var(--muted);}
+  .c-main h3{font-size:1.2rem;line-height:1.25;}
+  .c-main p{color:var(--teal);font-size:.92rem;}
+  .c-tag{font-family:'Fira Code';font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:40px;border:1px solid var(--line);color:var(--muted);}
+  .c-arrow{color:var(--door);font-size:1.2rem;transition:transform .4s var(--spring);}
+  .career-row:hover .c-arrow{transform:translateX(6px);}
+  .c-div{text-align:center;color:var(--door);font-size:.7rem;opacity:.55;padding:4px 0;max-width:860px;}
+
+  /* ---------- WRITING-STYLE PROJECT CARDS ---------- */
+  .writing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .write-card{
+    display:flex;flex-direction:column;gap:14px;min-height:170px;padding:30px 28px;border-radius:18px;
+    background:var(--wt,#FFE4F1);border:1.5px solid transparent;
+    transition:transform .5s var(--spring),border-color .3s,box-shadow .4s,opacity 1s var(--ease),translate 1s var(--ease);
+  }
+  .write-card:nth-child(2){--wt:#E3EAFF;}
+  .write-card:nth-child(3){--wt:#FFF5CC;}
+  .write-card:hover{transform:translateY(-8px);border-color:var(--charcoal);box-shadow:8px 8px 0 var(--charcoal);}
+  .w-cat{align-self:flex-start;font-family:'Fira Code';font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--door);background:#fff;padding:5px 12px;border-radius:40px;}
+  .write-card h3{font-size:1.55rem;line-height:1.2;letter-spacing:-.01em;}
+  .w-go{margin-top:auto;font-family:'Fira Code';font-size:.82rem;color:var(--charcoal);}
+  .w-go b{display:inline-block;color:var(--door);font-weight:400;transition:transform .4s var(--spring);}
+  .write-card:hover .w-go b{transform:translateX(6px);}
+
+  @media (max-width:1000px){ .writing-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:820px){
+    .writing-grid{grid-template-columns:1fr;}
+    .career-row{grid-template-columns:44px 1fr 20px;gap:4px 14px;padding:16px 10px;}
+    .c-logo{width:44px;height:44px;grid-row:span 2;}
+    .c-date{grid-column:2;grid-row:1;}
+    .c-main{grid-column:2;grid-row:2;}
+    .c-tag{display:none;}
+    .c-arrow{grid-column:3;grid-row:1 / span 2;}
+  }
+
+  /* ---------- HEADSHOT ---------- */
+  .window .window-note{bottom:-52px;right:-4px;}
+  .window-scene.photo{background:var(--sun);box-shadow:14px 14px 0 var(--door);overflow:hidden;}
+  .window-scene.photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block;transition:transform 1.2s var(--ease);}
+  .window:hover .window-scene.photo img{transform:scale(1.05);}
+
+  /* ---------- HORIZONTAL CAREER CARDS ---------- */
+  .career-ctrl{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+  .swipe-hint{font-size:1.4rem;}
+  .c-btn{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--charcoal);background:transparent;font-size:1.1rem;margin-left:10px;color:var(--charcoal);transition:background .3s,color .3s,transform .4s var(--spring);}
+  .c-btn:hover{background:var(--charcoal);color:var(--plaster);transform:scale(1.08);}
+  .c-btn:disabled{opacity:.3;pointer-events:none;}
+  .career-track{
+    position:relative;display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;
+    padding:26px 4px 30px;scrollbar-width:none;cursor:grab;
+    -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);
+  }
+  .career-track::-webkit-scrollbar{display:none;}
+  .career-track.dragging{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing;}
+  .career-track.dragging .career-card{pointer-events:none;}
+  .career-card{
+    position:relative;flex:0 0 270px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;
+    min-height:300px;padding:28px 24px 22px;border-radius:20px;background:#fff;border:1.5px solid var(--line);
+    transition:transform .5s var(--spring),border-color .3s,box-shadow .4s;user-select:none;
+  }
+  .career-card::before{content:'';position:absolute;top:-14px;left:-24px;right:-24px;height:2px;background:var(--line);}
+  .cc-pin{position:absolute;top:-21px;left:24px;width:16px;height:16px;border-radius:50%;background:var(--lc);border:3px solid var(--plaster);box-shadow:0 0 0 1.5px var(--lc);transition:transform .4s var(--spring);}
+  .career-card:hover{transform:translateY(-10px);border-color:var(--charcoal);box-shadow:8px 8px 0 var(--lc);}
+  .career-card:hover .cc-pin{transform:scale(1.4);}
+  .career-card .c-logo{margin-bottom:16px;}
+  .career-card h3{font-size:1.25rem;line-height:1.2;margin-top:4px;}
+  .career-card p{color:var(--teal);font-size:.95rem;}
+  .c-foot{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:center;}
+  .career-card:hover .c-arrow{transform:translateX(6px);}
+  .career-progress{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px;}
+  .career-progress span{display:block;height:100%;width:100%;background:var(--door);transform-origin:left;transform:scaleX(.1);transition:transform .2s;}
+  @media (max-width:820px){
+    .career-card{flex-basis:78%;}
+    .c-btn{display:none;}
+    .career-card .c-tag{display:inline-block;}
+  }
+
+  /* ---------- STORE LINKS ---------- */
+  .channel-card{display:flex;flex-direction:column;align-items:center;}
+  .channel-card p{margin-bottom:18px;}
+  .stash-go{margin-top:auto;font-family:'Fira Code';font-size:.8rem;color:var(--charcoal);}
+  .stash-go b,.stash-links b{display:inline-block;font-weight:400;color:var(--door);transition:transform .4s var(--spring);}
+  .channel-card:hover .stash-go b{transform:translate(3px,-3px);}
+  .stash-links{margin-top:auto;display:flex;gap:10px;}
+  .stash-links a{font-family:'Fira Code';font-size:.78rem;padding:7px 14px;border-radius:40px;border:1.5px solid var(--charcoal);background:#fff;transition:background .3s,color .3s;}
+  .stash-links a:hover{background:var(--charcoal);color:var(--plaster);}
+  .stash-links a:hover b{transform:translate(3px,-3px);color:var(--sun);}
+
+  /* ---------- SECTOR ICONS ---------- */
+  .career-card .c-logo{
+    width:58px;height:58px;border-radius:18px;position:relative;overflow:hidden;
+    background:linear-gradient(140deg, color-mix(in srgb, var(--lc) 70%, #fff) 0%, var(--lc) 100%);
+    color:#fff;box-shadow:0 10px 22px -10px var(--lc), inset 0 1px 0 rgba(255,255,255,.45);
+  }
+  .career-card .c-logo::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 25% 20%,rgba(255,255,255,.45),transparent 55%);pointer-events:none;}
+  .career-card .c-logo svg{width:28px;height:28px;position:relative;z-index:1;transition:transform .5s var(--spring);}
+  .career-card[style*="--sun"] .c-logo,.career-card[style*="--lime"] .c-logo{color:var(--charcoal);}
+  .career-card:hover .c-logo{transform:rotate(-6deg) scale(1.08);}
+  .career-card:hover .c-logo svg{transform:scale(1.15) rotate(6deg);}
+  .career-card:hover .ic-music svg{animation:ic-bop .6s ease-in-out infinite alternate;}
+  .career-card:hover .ic-truck svg{animation:ic-drive .5s ease-in-out infinite alternate;}
+  .career-card:hover .ic-bell svg{animation:ic-ring .25s ease-in-out infinite alternate;transform-origin:50% 80%;}
+  .career-card:hover .ic-camera svg{animation:ic-flash .9s ease-in-out infinite;}
+  @keyframes ic-bop{from{transform:translateY(2px) rotate(-6deg)}to{transform:translateY(-3px) rotate(6deg)}}
+  @keyframes ic-drive{from{transform:translateX(-3px)}to{transform:translateX(3px)}}
+  @keyframes ic-ring{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+  @keyframes ic-flash{0%,100%{transform:scale(1.1)}50%{transform:scale(1.25)}}
 </style>
 </head>
 <body class="loading">
@@ -483,15 +716,17 @@
     <ul class="navlinks">
       <li><a href="#home"><span data-t="Door">Door</span></a></li>
       <li><a href="#about"><span data-t="Living Room">Living Room</span></a></li>
-      <li><a href="#projects"><span data-t="Workshop">Workshop</span></a></li>
-      <li><a href="#shelf"><span data-t="Shelf">Shelf</span></a></li>
-      <li><a href="#contact"><span data-t="Porch">Porch</span></a></li>
+      <li><a href="#experience"><span data-t="Kitchen">Kitchen</span></a></li>
+      <li><a href="#projects"><span data-t="Bedroom">Bedroom</span></a></li>
+      <li><a href="#stash"><span data-t="Store">Store</span></a></li>
+      <li><a href="#shelf"><span data-t="Bookshelf">Bookshelf</span></a></li>
+      <li><a href="#contact"><span data-t="Balcony">Balcony</span></a></li>
     </ul>
     <button class="navtoggle">Menu</button>
   </div>
 </nav>
 
-<!-- HOME -->
+<!-- 1. HOME — THE DOOR -->
 <section id="home" class="room">
   <span class="room-label" data-type>Room 00 &mdash; The Door</span>
   <div class="blob b1" data-depth="0.6"></div>
@@ -522,182 +757,167 @@
 
     <div class="tag reveal">Digital home &middot; est. 2026</div>
     <h1 class="hero-name split" data-split>Chidera <span class="accent">OG<svg class="underline-svg" viewBox="0 0 100 12" preserveAspectRatio="none"><path d="M2 8 Q 25 2 50 7 T 98 5"/></svg></span> Onyekachukwu</h1>
-    <p class="hero-tag reveal">Somewhere between <span class="rotator" id="rotator"><span class="on">media</span><span>tech</span><span>creative entrepreneurship</span><span>storytelling</span></span></p>
-    <p class="hero-copy reveal">Consider this like my digital residence. Just like I have a physical home, this is where I reside online &mdash; my work experience over the years, skills honed with that experience, projects I'm building, my resume, creative channels, publications, and my media library.</p>
-    <p class="hero-copy reveal"><span class="scribble" style="font-size:1.5rem;">Oh, you are in for a treat.</span></p>
-    <p class="hero-copy reveal">You're presently at the door to my digital home &mdash; scroll down to enter the living room.</p>
+    <p class="hero-title reveal"><i>&#10022;</i> Olugbajie Mmadu 1 <i>&#10022;</i></p>
+    <p class="hero-tag reveal">Somewhere between <span class="hl hl-1">artistry</span>, <span class="hl hl-2">technology</span>, and <span class="hl hl-3">creative entrepreneurship</span>.</p>
     <div class="hero-social reveal">
-      <a href="#" data-magnet>LinkedIn</a><a href="#" data-magnet>Instagram</a><a href="#" data-magnet>Substack</a><a href="#" data-magnet>Medium</a>
-      <a href="#" data-magnet>X</a><a href="#" data-magnet>TikTok</a><a href="#" data-magnet>Facebook</a><a href="#" data-magnet>YouTube</a>
+      <a href="https://www.linkedin.com/in/chidera-og-onyekachukwu-705103183" target="_blank" rel="noopener">LinkedIn <b>&rarr;</b></a><a href="https://www.instagram.com/mamichidera" target="_blank" rel="noopener">Instagram <b>&rarr;</b></a><a href="https://www.tiktok.com/@mamichidera" target="_blank" rel="noopener">TikTok <b>&rarr;</b></a>
     </div>
+    <p class="hero-copy reveal">Consider this like my digital residence. Just like I have a physical home, this is where I reside online. Here, you will find my work experience over the years, projects that I&rsquo;m working on, creative channels, and my media library.</p>
+    <p class="hero-copy reveal"><span class="scribble" style="font-size:1.6rem;">Oh, you are in for a treat.</span></p>
     <a href="#about" class="scrolldown"><span class="line"></span>open the door</a>
   </div>
 </section>
 
-<div class="marquee"><div class="marquee-track">
-  <span>Media</span><i>&#10022;</i><span class="o">Tech</span><i>&#10022;</i><span>Creative Entrepreneurship</span><i>&#10022;</i><span class="o">Strategy</span><i>&#10022;</i><span>Storytelling</span><i>&#10022;</i>
-  <span>Media</span><i>&#10022;</i><span class="o">Tech</span><i>&#10022;</i><span>Creative Entrepreneurship</span><i>&#10022;</i><span class="o">Strategy</span><i>&#10022;</i><span>Storytelling</span><i>&#10022;</i>
-</div></div>
+<div class="footnote"><div class="fn-track"><span>You are presently at the door to my digital home; scroll down to enter the living room.</span></div></div>
 
-<!-- ABOUT -->
+<!-- 2. ABOUT — LIVING ROOM -->
 <section id="about" class="room">
   <span class="room-label" data-type>Room 01 &mdash; The Living Room</span>
   <div class="wrap">
     <div class="about-grid">
       <div class="window reveal" id="window">
-        <div class="window-scene">
-          <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
-          <div class="hill"></div><div class="hill h2"></div>
-          <div class="caption">pencil-sketch portrait, framed like a window</div>
-        </div>
-        <div class="window-cross"></div>
-        <div class="shutter l"></div><div class="shutter r"></div>
-        <span class="window-note scribble">&larr; that's me (soon)</span>
+        <div class="window-scene photo"><img src="images/chidera-og.jpg" alt="Portrait of Chidera OG Onyekachukwu" width="900" height="1200" loading="lazy"><div class="shutter l"></div><div class="shutter r"></div></div>
+        <span class="window-note scribble">&larr; that&rsquo;s me!</span>
       </div>
       <div class="about-copy">
-        <h2 class="split" data-split>Hello, I'm Chidera: a <em>multidisciplinary</em> builder.</h2>
-        <p class="reveal">I move between media, technology, and creative entrepreneurship, picking up whichever tool the moment calls for.</p>
-        <p class="reveal">Make yourself at home. Everything here, like me, is a work in progress.</p>
-        <div class="disciplines reveal">
-          <span class="pill">Media</span><span class="pill">Tech</span><span class="pill">Entrepreneurship</span><span class="pill">Strategy</span>
-        </div>
+        <h2 class="split" data-split>Kedu, I&rsquo;m Chidera OG, a <em>multidisciplinary</em> creator &amp; builder.</h2>
+        <p class="reveal lead">I move between artistry, technology, and creative entrepreneurship.</p>
+        <p class="reveal">I began my creative recovery in 2020. I started with a 30-day writing challenge, which I hope no one finds, but it&rsquo;ll come up as you experience my digital home for those curious enough. All the articles were handwritten and typed into the Medium app on my iPhone 7+ that year. All the great things I have gone on to achieve since then are a result of that one decision. It&rsquo;s still one of my proudest moments. <span class="scribble big">It takes audacity always.</span></p>
+        <p class="reveal">Whatever my life becomes, I credit it to my mom, my ever-supportive community, and my chi, who has given me the persistence, consistency &amp; audacity to achieve.</p>
+        <p class="reveal goal">My life&rsquo;s goal is simple: <strong>do the work, bet on myself, and become a global leader.</strong></p>
+        <p class="reveal muted-note">Make yourself at home. Everything here, like me, is a work in progress.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
+<div class="footnote"><div class="fn-track"><span>You are in the living room now.</span></div></div>
+
+<!-- 3. EXPERIENCE — KITCHEN -->
 <section id="experience" class="room">
-  <span class="room-label" data-type>Room 02 &mdash; The Hallway</span>
+  <span class="room-label" data-type>Room 02 &mdash; The Kitchen</span>
   <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Hallway</h2><span class="tag">/ experience over the years</span></div>
-    <div class="timeline" id="timeline">
-      <div class="rail"></div><div class="rail-fill" id="railFill"></div>
-      <div class="hall-item reveal"><span class="dot"></span><div class="hall-year">2024&mdash;Now</div><div class="hall-role"><h3>Role Title Here</h3><div class="org">Company / Venture</div><p>What you owned, and what changed because you were there.</p></div></div>
-      <div class="hall-item reveal"><span class="dot"></span><div class="hall-year">2022&mdash;2024</div><div class="hall-role"><h3>Role Title Here</h3><div class="org">Company / Venture</div><p>What you owned, and what changed because you were there.</p></div></div>
-      <div class="hall-item reveal"><span class="dot"></span><div class="hall-year">2020&mdash;2022</div><div class="hall-role"><h3>Role Title Here</h3><div class="org">Company / Venture</div><p>What you owned, and what changed because you were there.</p></div></div>
+    <div class="sec-head stack"><h2 class="split" data-split>The Kitchen</h2><span class="sec-line"></span><p class="sec-sub">Experience over the years</p></div>
+    <div class="career-wrap reveal">
+      <div class="career-ctrl">
+        <span class="swipe-hint scribble">&larr; swipe &rarr;</span>
+        <div><button class="c-btn" id="careerPrev" aria-label="Previous roles">&larr;</button><button class="c-btn" id="careerNext" aria-label="Next roles">&rarr;</button></div>
+      </div>
+      <div class="career-track" id="careerTrack" data-cursor="drag">
+        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.5"/><circle cx="18" cy="10" r=".6" fill="currentColor"/></svg></span><h3>Photography &amp; Videography</h3><p>Social Media Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--teal)"><span class="cc-pin"></span><span class="c-logo ic-pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><h3>Design Sector</h3><p>Content Associate</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--violet)"><span class="cc-pin"></span><span class="c-logo ic-music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Music Artiste</h3><p>Project Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--sun)"><span class="cc-pin"></span><span class="c-logo ic-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 10v6"/></svg></span><h3>Higher Institution</h3><p>Lecturer</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--lime)"><span class="cc-pin"></span><span class="c-logo ic-bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M4 16a8 8 0 0 1 16 0z"/><path d="M12 8V5"/><path d="M10 5h4"/></svg></span><h3>Hospitality Sector</h3><p>Project Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--door)"><span class="cc-pin"></span><span class="c-logo ic-truck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h12v11H2z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><h3>Logistics Sector</h3><p>Media Support</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--teal)"><span class="cc-pin"></span><span class="c-logo ic-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2.5"/><path d="M2 10.5h20"/><path d="M6 15h4"/><path d="M15 15h3"/></svg></span><h3>Fintech Sector</h3><p>Customer Care Rep</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--violet)"><span class="cc-pin"></span><span class="c-logo ic-media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2.5"/><path d="M16 2l-4 4-4-4"/><path d="M10 11v5.5l4.5-2.75z" fill="currentColor"/></svg></span><h3>Media Sector</h3><p>Growth Manager</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+        <div class="career-card" style="--lc:var(--sun)"><span class="cc-pin"></span><span class="c-logo ic-drop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5S5.5 9.6 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9.6 12 2.5 12 2.5z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span><h3>Oil &amp; Gas Sector</h3><p>Sales Coordinator</p><div class="c-foot"><span class="c-tag">Work</span><span class="c-arrow">&rarr;</span></div></div>
+      </div>
+      <div class="career-progress"><span id="careerBar"></span></div>
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
-<section id="skills" class="room">
-  <span class="room-label" data-type>Room 03 &mdash; The Toolbox</span>
-  <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Toolbox</h2><span class="tag">/ skills honed with this experience</span></div>
-    <div class="toolbox reveal" id="toolbox">
-      <span class="toolbox-hint scribble">psst &mdash; drag them around</span>
-      <span class="skill-tag">Brand Strategy</span><span class="skill-tag">Content Design</span>
-      <span class="skill-tag">Product Thinking</span><span class="skill-tag">Storytelling</span>
-      <span class="skill-tag">Community Building</span><span class="skill-tag">Creative Direction</span>
-      <span class="skill-tag">Copywriting</span><span class="skill-tag">Partnerships</span>
-    </div>
-  </div>
-</section>
+<div class="footnote"><div class="fn-track"><span>Do you like my kitchen area? You can tell I&rsquo;ve been cooking, no?</span></div></div>
 
-<div class="marquee alt"><div class="marquee-track">
-  <span>Things I'm building</span><i>&#10022;</i><span class="o">Drop by Drop</span><i>&#10022;</i><span>POL +234</span><i>&#10022;</i><span class="o">Facedolls</span><i>&#10022;</i><span>Regali</span><i>&#10022;</i>
-  <span>Things I'm building</span><i>&#10022;</i><span class="o">Drop by Drop</span><i>&#10022;</i><span>POL +234</span><i>&#10022;</i><span class="o">Facedolls</span><i>&#10022;</i><span>Regali</span><i>&#10022;</i>
-</div></div>
-
-<!-- PROJECTS -->
+<!-- 4. CURRENT PROJECTS — BEDROOM -->
 <section id="projects" class="room">
-  <span class="room-label" data-type>Room 04 &mdash; The Workshop</span>
+  <span class="room-label" data-type>Room 03 &mdash; The Bedroom</span>
   <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Workshop</h2><span class="tag">/ projects</span></div>
-    <div class="proj-grid">
-      <a href="#" class="proj-card reveal" data-tilt data-cursor="view"><span class="proj-arrow">&#8599;</span><div class="proj-num">01</div><h3>Drop by Drop</h3><p>What this project is, who it's for, and the problem it's solving.</p></a>
-      <a href="#" class="proj-card reveal" data-tilt data-cursor="view"><span class="proj-arrow">&#8599;</span><div class="proj-num">02</div><h3>POL +234</h3><p>What this project is, who it's for, and the problem it's solving.</p></a>
-      <a href="#" class="proj-card reveal" data-tilt data-cursor="view"><span class="proj-arrow">&#8599;</span><div class="proj-num">03</div><h3>Facedolls</h3><p>What this project is, who it's for, and the problem it's solving.</p></a>
-      <a href="#" class="proj-card reveal" data-tilt data-cursor="view"><span class="proj-arrow">&#8599;</span><div class="proj-num">04</div><h3>Regali</h3><p>What this project is, who it's for, and the problem it's solving.</p></a>
+    <div class="sec-head stack"><h2 class="split" data-split>The Bedroom</h2><span class="sec-line"></span><p class="sec-sub">Current projects</p></div>
+    <div class="writing-grid">
+      <a href="#" class="write-card reveal"><span class="w-cat">Creative Director &amp; Founder</span><h3>Kefiyi Studios</h3></a>
+      <a href="#" class="write-card reveal"><span class="w-cat">Creative Director &amp; Founder</span><h3>The Highflyers Company</h3></a>
+      <a href="#" class="write-card reveal"><span class="w-cat">Co-Founder</span><h3>Algoraware Technology Solutions</h3></a>
     </div>
   </div>
 </section>
 
-<!-- RESUME -->
-<section id="resume" class="room">
-  <span class="room-label" data-type>Room 05 &mdash; The Study</span>
+<div class="footnote"><div class="fn-track"><span>We are halfway through this digital tour now. You are in the bedroom now. Just like Nyesom Wike would say, &lsquo;Melembe Melembe&rsquo;, that is to say, calm down!</span></div></div>
+
+<!-- 5. CREATIVE STASH — STORE -->
+<section id="stash" class="room">
+  <span class="room-label" data-type>Room 04 &mdash; The Store</span>
   <div class="wrap">
-    <div class="resume-card reveal">
-      <span class="paper"></span>
-      <div><h3>Want the long version?</h3><p>Every role, in order, with the receipts.</p></div>
-      <a href="#" class="btn" data-magnet><span>Download CV</span> <span class="arr">&#8594;</span></a>
+    <div class="sec-head"><h2 class="split" data-split>The Store</h2><span class="tag">/ creative stash &mdash; hover to peek inside</span></div>
+    <div class="channel-grid four">
+      <div class="channel-card reveal"><div class="channel-glyph"><span class="in">&#9733;</span><span class="lf"></span></div><span class="stash-label">Magazine &amp; Podcast</span><h3>Superstar</h3><p>Superstar Magazine &amp; Podcast.</p><div class="stash-links"><a href="https://open.spotify.com/episode/46afyIFuL7scfnwU8sO9Lw" target="_blank" rel="noopener" data-cursor="listen">Listen <b>&#8599;</b></a><a href="https://metrotimes.ng/superstar-africa-angel-nduka-nwosu-the-angel-of-consistent-doings/" target="_blank" rel="noopener" data-cursor="read">Read <b>&#8599;</b></a></div></div>
+      <a href="files/chidera-og-creative-portfolio.pdf" target="_blank" rel="noopener" class="channel-card reveal" data-cursor="open"><div class="channel-glyph"><span class="in">&#9998;</span><span class="lf"></span></div><span class="stash-label">Portfolio</span><h3>My Portfolio</h3><p>My full creative portfolio.</p><span class="stash-go">View PDF <b>&#8599;</b></span></a>
+      <a href="https://linktr.ee/mamichidera" target="_blank" rel="noopener" class="channel-card reveal" data-cursor="open"><div class="channel-glyph"><span class="in">&#10077;</span><span class="lf"></span></div><span class="stash-label">Publications</span><h3>Publications</h3><p>Everything I&rsquo;ve written, in one Linktree.</p><span class="stash-go">Read <b>&#8599;</b></span></a>
+      <a href="https://www.instagram.com/dropbydrop.ng" target="_blank" rel="noopener" class="channel-card reveal" data-cursor="open"><div class="channel-glyph"><span class="in">&#128167;</span><span class="lf"></span></div><span class="stash-label">Project Manager</span><h3>Drop by Drop</h3><p>Project manager from start to inception.</p><span class="stash-go">Visit <b>&#8599;</b></span></a>
     </div>
   </div>
 </section>
 
-<!-- CHANNELS -->
-<section id="channels" class="room">
-  <span class="room-label" data-type>Room 06 &mdash; The Corridor</span>
-  <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Corridor</h2><span class="tag">/ creative channels &mdash; hover to peek inside</span></div>
-    <div class="channel-grid">
-      <div class="channel-card reveal"><div class="channel-glyph"><span class="in">&#9998;</span><span class="lf"></span></div><h3>Design</h3><p>Visual work and brand systems.</p></div>
-      <div class="channel-card reveal"><div class="channel-glyph"><span class="in">&#9673;</span><span class="lf"></span></div><h3>Visual</h3><p>Photography and film.</p></div>
-      <div class="channel-card reveal"><div class="channel-glyph"><span class="in">&#10077;</span><span class="lf"></span></div><h3>Writing</h3><p>Essays on media, tech, and building.</p></div>
-    </div>
-  </div>
-</section>
+<div class="footnote"><div class="fn-track"><span>In the store, you can find all my creative projects. Remember, it&rsquo;s no rush.</span></div></div>
 
-<!-- PUBLICATIONS -->
-<section id="publications" class="room">
-  <span class="room-label" data-type>Room 07 &mdash; The Bookshelf</span>
-  <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Bookshelf</h2><span class="tag">/ publications</span></div>
-    <a href="#" class="pub-row reveal" data-cursor="read"><span class="pub-title">Publication Title Here</span><span class="pub-meta">Outlet &middot; 2026 <b>&#8594;</b></span></a>
-    <a href="#" class="pub-row reveal" data-cursor="read"><span class="pub-title">Publication Title Here</span><span class="pub-meta">Outlet &middot; 2025 <b>&#8594;</b></span></a>
-    <a href="#" class="pub-row reveal" data-cursor="read"><span class="pub-title">Publication Title Here</span><span class="pub-meta">Outlet &middot; 2025 <b>&#8594;</b></span></a>
-  </div>
-</section>
-
-<!-- SHELF -->
+<!-- 6. MEDIA LIBRARY — BOOKSHELF -->
 <section id="shelf" class="room">
-  <span class="room-label" data-type>Room 08 &mdash; The Media Cabinet</span>
+  <span class="room-label" data-type>Room 05 &mdash; The Bookshelf</span>
   <div class="wrap">
-    <div class="sec-head"><h2 class="split" data-split>The Media Cabinet</h2><span class="tag">/ OG's media library</span></div>
+    <div class="sec-head"><h2 class="split" data-split>The Bookshelf</h2><span class="tag">/ OG&rsquo;s media library</span></div>
     <div class="shelf-grid">
       <div class="shelf-col reveal">
         <div class="shelf-icon"><span class="book"></span><span class="book"></span><span class="book"></span><span class="book"></span></div>
-        <span class="label">READING</span>
-        <ul><li><strong>Book Title</strong><span>Author</span></li><li><strong>Book Title</strong><span>Author</span></li><li><strong>Book Title</strong><span>Author</span></li></ul>
+        <span class="label">CURRENT READ</span>
+        <ul>
+          <li><strong>Things Fall Apart</strong><span>Chinua Achebe</span></li>
+          <li><strong>Dream Count</strong><span>Chimamanda Ngozi Adichie</span></li>
+          <li><strong>The Girl Entrepreneur</strong><span>Ibukun Awosika</span></li>
+          <li><strong>The Artist&rsquo;s Way</strong><span>Julia Cameron</span></li>
+        </ul>
       </div>
       <div class="shelf-col reveal">
         <div class="shelf-icon"><span class="screen"></span></div>
-        <span class="label">WATCHING</span>
-        <ul><li><strong>Film / Show</strong><span>Director / Year</span></li><li><strong>Film / Show</strong><span>Director / Year</span></li><li><strong>Film / Show</strong><span>Director / Year</span></li></ul>
+        <span class="label">CURRENT SHOW</span>
+        <ul>
+          <li><strong>Merlin</strong><span>Series</span></li>
+          <li><strong>All&rsquo;s Fair</strong><span>Series</span></li>
+        </ul>
       </div>
       <div class="shelf-col reveal">
         <div class="shelf-icon" style="align-items:center;"><span class="vinyl"></span><span class="eq"><i></i><i></i><i></i><i></i></span></div>
-        <span class="label">LISTENING</span>
-        <ul><li><strong>Album / Song</strong><span>Artist</span></li><li><strong>Album / Song</strong><span>Artist</span></li><li><strong>Album / Song</strong><span>Artist</span></li></ul>
+        <span class="label">CURRENT ALBUM</span>
+        <ul>
+          <li><strong>The Life of Pablo</strong><span>Kanye West</span></li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PHILOSOPHY -->
+<div class="footnote"><div class="fn-track"><span>You are in the bookshelf area now. Entertain yourself and feed your eyes.</span></div></div>
+
+<!-- 7. PHILOSOPHY — RESTROOM -->
 <section id="philosophy" class="room">
-  <span class="room-label" data-type>Room 09 &mdash; Above the Mantel</span>
+  <span class="room-label" data-type>Room 06 &mdash; The Restroom</span>
   <div class="wrap">
+    <div class="tag reveal" style="color:var(--sun);margin-bottom:26px;">Core life philosophy</div>
     <div class="plaque-dots"><i></i><i></i><i></i></div>
-    <p class="quote" id="quote">Build what you wish existed &mdash; then let it introduce you.</p>
+    <p class="quote" id="quote">Great things always start in little rooms.</p>
     <div class="quote-sign scribble reveal">&mdash; OG</div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<div class="footnote dark"><div class="fn-track"><span>You are in the restroom now, as the name suggests. Rest, take in the view and enjoy some philosophy.</span></div></div>
+
+<!-- 8. CONTACT — BALCONY -->
 <section id="contact" class="room">
-  <span class="room-label" data-type>Room 10 &mdash; The Porch</span>
+  <span class="room-label" data-type>Room 07 &mdash; The Balcony</span>
   <div class="blob b2" style="left:-120px;right:auto;"></div>
   <div class="wrap">
-    <div class="tag reveal" style="margin-bottom:18px;">come on in</div>
-    <h2 class="big-hello" id="bigHello">Let's talk<span class="wave">&#128075;</span></h2>
-    <p class="contact-sub reveal">The porch light is always on.</p>
-    <a href="mailto:hello@chideraog.com" class="contact-email" id="email" data-magnet>hello@chideraog.com <span>&#8599;</span></a>
+    <div class="tag reveal" style="margin-bottom:18px;">contact me</div>
+    <h2 class="big-hello" id="bigHello">Let&rsquo;s talk<span class="wave">&#128075;</span></h2>
+    <p class="contact-sub reveal">Book a free 15-minute creative consultation for your next project.</p>
+    <a href="#" class="btn reserve" data-magnet><span>Reserve your spot here</span> <span class="arr">&rarr;</span></a>
+    <p class="or-line reveal">or send an email</p>
+    <a href="mailto:mamichidera@gmail.com" class="contact-email" id="email" data-magnet>mamichidera@gmail.com <span>&#8599;</span></a>
     <span class="copy-note" id="copyNote">click to copy &middot; or just say hi</span>
-    <div class="contact-social reveal"><a href="#">LinkedIn</a><a href="#">Instagram</a><a href="#">X</a><a href="#">Substack</a></div>
   </div>
 </section>
+
+<div class="footnote"><div class="fn-track"><span>You&rsquo;re in the balcony now. How was my digital tour? I would love to hear from you. Don&rsquo;t be shy, send me an email.</span></div></div>
 
 <footer>Chidera OG Onyekachukwu &copy; 2026 &mdash; Digital Home, all rooms accounted for. Built with <span class="heart">&#9829;</span></footer>
 
@@ -784,14 +1004,45 @@
   }, { threshold: 1 });
   if (!reduce) $$('[data-type]').forEach(el => { el.dataset.full = el.textContent; el.textContent = ''; typeIO.observe(el); });
 
-  /* ---- rotating words ---- */
-  const rot = $$('#rotator span'); let ri = 0;
-  setInterval(() => { rot[ri].classList.remove('on'); ri = (ri+1) % rot.length; rot[ri].classList.add('on'); }, 2200);
+  /* ---- quiet moving footnotes ---- */
+  $$('.fn-track').forEach(track => {
+    const src = track.querySelector('span');
+    for (let i = 0; i < 7; i++) { const c = src.cloneNode(true); c.setAttribute('aria-hidden','true'); track.appendChild(c); }
+    requestAnimationFrame(() => { track.style.animationDuration = Math.max(25, (track.scrollWidth / 2) / 38) + 's'; });
+  });
+
+  /* ---- horizontal career track ---- */
+  (() => {
+    const track = $('#careerTrack'), bar = $('#careerBar'), prev = $('#careerPrev'), next = $('#careerNext');
+    if (!track) return;
+    const step = () => (track.querySelector('.career-card').offsetWidth + 22) * (innerWidth > 820 ? 2 : 1);
+    prev.addEventListener('click', () => track.scrollBy({ left: -step() }));
+    next.addEventListener('click', () => track.scrollBy({ left: step() }));
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      const p = max > 0 ? track.scrollLeft / max : 1;
+      bar.style.transform = `scaleX(${Math.max(.08, track.clientWidth / track.scrollWidth + p * (1 - track.clientWidth / track.scrollWidth))})`;
+      prev.disabled = track.scrollLeft < 12; next.disabled = track.scrollLeft > max - 12;
+    };
+    track.addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
+    let down = false, startX = 0, startL = 0, moved = false;
+    track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = false; startX = e.clientX; startL = track.scrollLeft; });
+    addEventListener('pointermove', e => {
+      if (!down) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 5) { moved = true; track.classList.add('dragging'); }
+      if (moved) track.scrollLeft = startL - dx;
+    });
+    addEventListener('pointerup', () => {
+      if (!down) return; down = false;
+      if (moved) { track.classList.remove('dragging'); const w = step() / (innerWidth > 820 ? 2 : 1); track.scrollTo({ left: Math.round(track.scrollLeft / w) * w }); }
+    });
+  })();
 
   /* ---- nav hide/show, progress, rail, quote ---- */
-  const nav = $('#nav'), prog = $('#progress'), rail = $('#railFill'), tl = $('#timeline');
+  const nav = $('#nav'), prog = $('#progress');
   const quote = $('#quote');
-  quote.innerHTML = quote.textContent.split(/\s+/).map(w => `<span class="w${/wish|existed|introduce/.test(w)?' hl':''}">${w}</span>`).join(' ');
+  quote.innerHTML = quote.textContent.split(/\s+/).map(w => `<span class="w${/Great|little|rooms/.test(w)?' hl':''}">${w}</span>`).join(' ');
   const words = $$('.w', quote);
   let lastY = 0;
   function onScroll(){
@@ -800,9 +1051,6 @@
     nav.classList.toggle('scrolled', y > 40);
     nav.classList.toggle('hide', y > lastY && y > 300);
     lastY = y;
-    const r = tl.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (innerHeight*0.7 - r.top) / r.height));
-    rail.style.transform = `scaleY(${p})`;
     const q = quote.getBoundingClientRect();
     const qp = Math.min(1, Math.max(0, (innerHeight*0.85 - q.top) / (innerHeight*0.6)));
     const lit = Math.round(qp * words.length);
@@ -877,7 +1125,7 @@
   email.addEventListener('click', e => {
     if (!navigator.clipboard) return;
     e.preventDefault();
-    navigator.clipboard.writeText('hello@chideraog.com').then(() => {
+    navigator.clipboard.writeText('mamichidera@gmail.com').then(() => {
       note.textContent = 'copied! talk soon ✦';
       setTimeout(() => note.textContent = 'click to copy · or just say hi', 2600);
     });
