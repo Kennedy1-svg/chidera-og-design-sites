@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chidera-og-sites.netlify.app/sitemap.xml
