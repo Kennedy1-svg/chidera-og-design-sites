@@ -782,6 +782,9 @@
   #philosophy{background:linear-gradient(160deg,#03071E 0%,#370617 55%,#6A040F 100%);}
   .footnote.dark{border-color:#FFBA08;}
 
+
+  /* ---------- SINGLE PROJECT CARD ---------- */
+  .writing-grid{grid-template-columns:repeat(auto-fill,minmax(300px,380px));}
 </style>
 </head>
 <body class="loading">
@@ -833,7 +836,7 @@
   <div class="wrap">
     <div class="badge" aria-hidden="true">
       <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
-        <text><textPath href="#circ">digital home &middot; est. 2026 &middot; come in &middot;</textPath></text></svg>
+        <text><textPath href="#circ">digital home &middot; est. 2027 &middot; come in &middot;</textPath></text></svg>
       <div class="star">&#10022;</div>
     </div>
 
@@ -846,7 +849,7 @@
       </div>
     </div>
 
-    <div class="tag reveal">Digital home &middot; est. 2026</div>
+    <div class="tag reveal">Digital home &middot; est. 2027</div>
     <h1 class="hero-name split" data-split>Chidera <span class="accent">OG<svg class="underline-svg" viewBox="0 0 100 12" preserveAspectRatio="none"><path d="M2 8 Q 25 2 50 7 T 98 5"/></svg></span> Onyekachukwu</h1>
     <p class="hero-title reveal"><i>&#10022;</i> Olugbajie Mmadu 1 <i>&#10022;</i></p>
     <p class="hero-tag reveal">Somewhere between <span class="hl hl-1">artistry</span>, <span class="hl hl-2">technology</span>, and <span class="hl hl-3">creative entrepreneurship</span>.</p>
@@ -917,9 +920,7 @@
   <div class="wrap">
     <div class="sec-head stack"><h2 class="split" data-split>Current Projects</h2><span class="sec-line"></span><p class="sec-sub">The Bedroom</p></div>
     <div class="writing-grid">
-      <a href="#" class="write-card reveal"><span class="w-cat">Creative Director &amp; Founder</span><h3>K&egrave;f&iacute;y&iacute; Studios</h3></a>
-      <a href="#" class="write-card reveal"><span class="w-cat">Creative Director &amp; Founder</span><h3>The Highflyers Company</h3></a>
-      <a href="#" class="write-card reveal"><span class="w-cat">Co-Founder</span><h3>Algoraware Technology Solutions</h3></a>
+      <a href="https://www.instagram.com/kefiyistudios/" target="_blank" rel="noopener" class="write-card reveal" data-cursor="visit"><span class="w-cat">Creative Director &amp; Founder</span><h3>K&egrave;f&iacute;y&iacute; Studios</h3><span class="w-go">@kefiyistudios <b>&#8599;</b></span></a>
     </div>
     <div class="footnote reveal" role="note"><span class="fn-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div class="fn-window"><span class="fn-text">We are halfway through this digital tour now. You are in the bedroom now. Just like Nyesom Wike would say, &lsquo;Melembe Melembe&rsquo;, that is to say, calm down!</span></div></div>
   </div>
@@ -1053,20 +1054,7 @@
   </div>
 </div>
 
-<!-- soundtrack: official Spotify player (streams from Spotify; nothing is hosted here) -->
-<div class="music" id="music">
-  <div class="music-panel" id="musicPanel" hidden>
-    <div class="music-panel-head"><span>Now playing in the house</span><button class="music-x" id="musicHide" aria-label="Hide player">&times;</button></div>
-    <div class="music-embed"><div id="spotifyEmbed"></div></div>
-  </div>
-  <button class="music-btn" id="musicBtn" aria-controls="musicPanel" aria-label="Play Let It All Work Out by Lil Wayne">
-    <span class="disc" aria-hidden="true"></span>
-    <span class="music-txt"><b>Let It All Work Out</b><small id="musicState">Lil Wayne &middot; tap to play</small></span>
-    <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
-  </button>
-</div>
-
-<footer>Chidera OG Onyekachukwu &copy; 2026 &mdash; Digital Home, all rooms accounted for. Powered by Algoraware Technology Solutions.</footer>
+<footer>Chidera OG Onyekachukwu &copy; <span id="year">2026</span> &mdash; Digital Home, all rooms accounted for. Powered by Algoraware Technology Solutions.</footer>
 
 <script>
 (() => {
@@ -1172,43 +1160,6 @@
     $('#bookClose').addEventListener('click', close);
     modal.addEventListener('click', e => { if (e.target === modal) close(); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) close(); });
-  })();
-
-  /* ---- soundtrack: Spotify iFrame API, loaded only when someone taps play ---- */
-  (() => {
-    const TRACK = 'spotify:track:3BUWNzPWz2mDbptZmGEXpB'; // Let It All Work Out, Lil Wayne (Tha Carter V)
-    const box = $('#music'), btn = $('#musicBtn'), panel = $('#musicPanel'), state = $('#musicState');
-    if (!btn) return;
-    let ctrl = null, loading = false, wantPlay = false;
-    const setState = playing => {
-      box.classList.toggle('playing', playing);
-      state.textContent = playing ? 'Lil Wayne \u00b7 playing' : 'Lil Wayne \u00b7 tap to play';
-      btn.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + 'Let It All Work Out by Lil Wayne');
-    };
-    const fallback = () => {
-      if (ctrl) return;
-      $('.music-embed').innerHTML = '<iframe src="https://open.spotify.com/embed/track/3BUWNzPWz2mDbptZmGEXpB?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Let It All Work Out by Lil Wayne on Spotify"></iframe>';
-    };
-    window.onSpotifyIframeApiReady = IFrameAPI => {
-      IFrameAPI.createController($('#spotifyEmbed'), { uri: TRACK, width: '100%', height: 152 }, c => {
-        ctrl = c;
-        c.addListener('playback_update', e => setState(!e.data.isPaused));
-        c.addListener('ready', () => { if (wantPlay) c.play(); });
-      });
-    };
-    btn.addEventListener('click', () => {
-      panel.hidden = false;
-      if (ctrl) { ctrl.togglePlay(); return; }
-      wantPlay = true;
-      if (loading) return;
-      loading = true;
-      const sc = document.createElement('script');
-      sc.src = 'https://open.spotify.com/embed/iframe-api/v1'; sc.async = true;
-      sc.onerror = fallback;
-      document.body.appendChild(sc);
-      setTimeout(fallback, 8000); // API never answered: show the plain Spotify player instead
-    });
-    $('#musicHide').addEventListener('click', () => { panel.hidden = true; });
   })();
 
   /* ---- horizontal career track ---- */
@@ -1321,6 +1272,9 @@
   });
 
 })();
+
+/* footer year: always the current year */
+document.getElementById('year').textContent = new Date().getFullYear();
 
 /* mobile nav */
 document.querySelector('.navtoggle').addEventListener('click',()=>{
